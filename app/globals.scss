@@ -1,0 +1,49 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* KIET Custom Brand Colors */
+.kiet-bg-primary { background-color: #085290 !important; }
+.kiet-bg-secondary { background-color: #f15b20 !important; }
+.kiet-bg-tertiary { background-color: #164265 !important; }
+
+.kiet-text-primary { color: #085290 !important; }
+.kiet-text-secondary { color: #f15b20 !important; }
+.kiet-text-tertiary { color: #164265 !important; }
+
+/* Add this to the bottom of /app/globals.scss */
+
+/* Modal Animations */
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Custom Scrollbar for Modals */
+.custom-scrollbar {
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+  &::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: #164265; /* kiet-bg-tertiary fallback */
+    border-radius: 10px;
+  }
+  &::-webkit-scrollbar-thumb:hover {
+    background: #085290; /* kiet-bg-primary fallback */
+  }
+}
